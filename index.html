@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5ef" />
+    <meta name="description" content="FitStake — cam kết vận động, ghi nhận từng lần bạn đến phòng tập." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>FitStake — Move with intention</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell" id="app">
+      <aside class="sidebar" aria-label="Điều hướng chính">
+        <a class="brand" href="#home" aria-label="FitStake, tổng quan">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-name">fitstake<span class="brand-period">.</span></span>
+        </a>
+
+        <div class="workspace-label">KHÔNG GIAN CỦA BẠN</div>
+        <nav class="primary-nav">
+          <button class="nav-item is-active" data-view="home">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>
+            <span>Tổng quan</span><span class="nav-active-dot"></span>
+          </button>
+          <button class="nav-item" data-view="commitment">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-4.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.6-8 11-8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span>Cam kết của tôi</span>
+          </button>
+          <button class="nav-item" data-view="gym">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 9h.01M15 9h.01"/></svg></span>
+            <span>Quầy lễ tân</span><span class="nav-beta">DEMO</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+        <section class="sidebar-promo">
+          <div class="promo-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <div class="promo-title">Small steps.<br />Strong habits.</div>
+          <div class="promo-caption">Mỗi lần xuất hiện đều đáng giá.</div>
+          <div class="promo-dots"><span></span><span></span><span></span></div>
+        </section>
+        <button class="sidebar-profile" data-view="home" aria-label="Hồ sơ của An">
+          <span class="avatar avatar-dark">A</span>
+          <span class="profile-copy"><strong>An Nguyễn</strong><small>Thành viên</small></span>
+          <svg class="more-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        </button>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>FitStake</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><strong id="breadcrumb-current">Tổng quan</strong></div>
+          <div class="topbar-right">
+            <span class="demo-pill"><span class="pulse-dot"></span> BẢN DEMO</span>
+            <button class="icon-button notification-button" aria-label="Thông báo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i></i>
+            </button>
+            <button class="top-profile" data-view="home"><span class="avatar avatar-green">A</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+          </div>
+        </header>
+
+        <div class="demo-banner"><span class="banner-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg></span><span><strong>Chế độ trải nghiệm</strong> Điểm và lượt check-in chỉ được mô phỏng trên thiết bị này.</span><button class="banner-close" aria-label="Ẩn thông báo">×</button></div>
+
+        <section class="view is-visible" id="view-home" aria-labelledby="page-title">
+          <div class="page-heading heading-home">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> THỨ HAI, 9 THÁNG 11</div><h1 id="page-title">Chào buổi sáng, An <span class="wave">✳</span></h1><p>Mỗi lần bạn đến tập, bạn lại tiến gần hơn một chút.</p></div>
+            <button class="button button-dark" data-action="checkin"><span>Check-in tại gym</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="hero-card">
+              <div class="hero-noise"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+              <div class="hero-topline"><span class="hero-tag"><span></span> CAM KẾT ĐANG THỰC HIỆN</span><button class="hero-more" aria-label="Tùy chọn cam kết">···</button></div>
+              <div class="hero-content"><div class="hero-copy"><div class="hero-kicker">TUẦN NÀY, BẠN ĐÃ ĐẾN</div><div class="hero-number"><span id="hero-count">3</span><span class="hero-slash">/</span><span id="hero-target">5</span><span class="hero-unit">buổi</span></div><p>Đi thêm hai lần nữa, bạn sẽ hoàn thành mục tiêu.</p><button class="hero-link" data-view="commitment">Xem cam kết <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+                <div class="progress-ring" id="progress-ring" role="img" aria-label="Tiến độ cam kết 60 phần trăm"><div class="ring-inner"><strong id="progress-percent">60<span>%</span></strong><small>HOÀN THÀNH</small></div></div>
+              </div>
+              <div class="hero-bottom"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span id="commitment-dates">09 — 15 THÁNG 11, 2026</span></span><span class="hero-location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> THE GROVE FITNESS</span></div>
+            </article>
+
+            <article class="weekly-card panel-card">
+              <div class="panel-heading"><div><div class="eyebrow">NHỊP ĐỘ CỦA BẠN</div><h2>Tuần này</h2></div><button class="period-select" aria-label="Tuần hiện tại">7 ngày <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button></div>
+              <div class="week-chart" id="week-chart" aria-label="Hoạt động trong tuần"></div>
+              <div class="chart-footer"><span><i class="legend-dot"></i> Buổi tập hoàn thành</span><span id="week-summary">3 / 5 mục tiêu</span></div>
+            </article>
+
+            <article class="stat-card stat-streak"><div class="stat-icon streak-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4.4 0 7-3.1 7-7.3 0-3.4-2.1-5.8-4.4-8.7-.2 2-1.5 3.3-2.6 4.1C11.5 7.6 10 4.9 7.3 3 7.8 7.7 5 9.7 5 14.4 5 19 7.8 22 12 22Z"/><path d="M12 22c-1.8 0-3-1.4-3-3.3 0-1.8 1.3-3.1 2.5-4.5.2 1 .9 1.6 1.6 2 1-1 1.6-2 1.5-3.4 1.3 1.4 2 3.2 2 5 0 2.5-1.7 4.2-4.6 4.2Z"/></svg></div><div class="stat-label">CHUỖI HIỆN TẠI</div><div class="stat-value"><span id="streak-count">2</span> <small>ngày</small></div><div class="stat-foot"><span class="mini-spark">↗</span> Bạn đang giữ nhịp tốt!</div></article>
+            <article class="stat-card stat-points"><div class="stat-icon points-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5L12 3Z"/><path d="m19 16 .8 1.7L22 19l-2.2 1.3L19 22l-.8-1.7L16 19l2.2-1.3L19 16Z"/></svg></div><div class="stat-label">FIT POINTS <span class="info-dot" title="Điểm trải nghiệm mô phỏng">i</span></div><div class="stat-value"><span id="point-count">120</span> <small>pts</small></div><div class="stat-foot">+20 pts <span>từ buổi tập gần nhất</span></div></article>
+
+            <article class="activity-card panel-card">
+              <div class="panel-heading"><div><div class="eyebrow">HÀNH TRÌNH CỦA BẠN</div><h2>Gần đây</h2></div><button class="text-link" data-view="commitment">Tất cả hoạt động <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+              <div class="activity-list" id="activity-list"></div>
+            </article>
+
+            <article class="quote-card"><div class="quote-mark">“</div><p>Không cần phải hoàn hảo.<br /><strong>Chỉ cần tiếp tục xuất hiện.</strong></p><div class="quote-footer"><span class="quote-line"></span> THE FITSTAKE WAY <span class="quote-star">✳</span></div><div class="quote-graphic"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></article>
+          </div>
+          <footer class="page-footer"><span>FITSTAKE © 2026</span><span><i class="footer-status"></i> MỌI HỆ THỐNG HOẠT ĐỘNG</span><span>BUILT FOR BETTER HABITS</span></footer>
+        </section>
+
+        <section class="view" id="view-commitment" aria-labelledby="commitment-page-title">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> GIỮ LỜI HỨA VỚI CHÍNH MÌNH</div><h1 id="commitment-page-title">Cam kết của tôi</h1><p>Mục tiêu nhỏ, tiến bộ bền vững. Bạn chọn nhịp độ của riêng mình.</p></div><button class="button button-dark" data-action="new-commitment"><span>Tạo cam kết</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-7-7h14"/></svg></button></div>
+          <div class="commitment-layout"><div class="commitment-main"><div class="section-label"><span>ĐANG THỰC HIỆN</span><span class="section-count" id="active-count">01</span></div><div id="commitment-card-slot"></div><div class="soft-note"><span class="note-icon">✳</span><div><strong>Tiến bộ theo cách của bạn.</strong><span>Cam kết là công cụ khích lệ. Bỏ lỡ một ngày không làm bạn mất điểm hay tiền.</span></div></div></div>
+            <aside class="commitment-side"><article class="side-info-card"><div class="side-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="eyebrow">AN TOÀN THEO THIẾT KẾ</div><h3>Cam kết để tạo<br />thói quen tốt.</h3><p>FitStake bản thử nghiệm chỉ dùng điểm mô phỏng. Không có đặt cọc, phạt tiền hay lợi nhuận.</p><div class="side-info-line"><span>Tiền thật</span><strong>Không dùng</strong></div><div class="side-info-line"><span>Điểm thưởng</span><strong>Chỉ mô phỏng</strong></div><div class="side-info-line"><span>Mạng blockchain</span><strong>Chưa kết nối</strong></div></article></aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-gym" aria-labelledby="gym-page-title">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE GROVE FITNESS · QUẦY LỄ TÂN</div><h1 id="gym-page-title">Xác nhận lượt tập</h1><p>Quét mã trên điện thoại hội viên hoặc nhập mã check-in bên dưới.</p></div><span class="desk-open"><i></i> QUẦY ĐANG MỞ</span></div>
+          <div class="gym-layout"><article class="gym-scanner-card"><div class="scanner-heading"><div><div class="eyebrow">CHECK-IN HỘI VIÊN</div><h2>Họ đã sẵn sàng chưa?</h2></div><span class="scanner-camera"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg></span></div>
+            <div class="scan-tabs"><button class="scan-tab is-selected" data-scan-tab="code">Nhập mã</button><button class="scan-tab" data-scan-tab="camera">Quét QR <span>SẮP CÓ</span></button></div>
+            <div class="scanner-body"><form id="gym-checkin-form"><label for="checkin-code">MÃ CHECK-IN</label><div class="code-input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3"/></svg><input id="checkin-code" name="code" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Nhập 6 chữ số" aria-describedby="code-help" /><button type="button" class="paste-code" id="demo-code-button">Dùng mã mẫu</button></div><div id="code-help" class="input-help">Hội viên mở FitStake và đọc mã hiển thị trên màn hình.</div><button type="submit" class="button button-green confirm-button"><span>Xác nhận lượt tập</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></form>
+              <div class="scanner-status" id="scanner-status"><div class="scanner-status-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></div><div><strong>Sẵn sàng xác nhận</strong><span>Yêu cầu hội viên mở mã trên ứng dụng FitStake.</span></div></div>
+            </div><div class="scanner-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/></svg> Chỉ xác nhận khi hội viên có mặt tại quầy.</div></article>
+            <aside class="gym-side"><article class="gym-location-card"><div class="location-image"><div class="location-sun"></div><div class="location-building"><span></span><span></span><span></span><span></span></div><div class="location-caption">THE GROVE<br /><small>FITNESS CLUB</small></div></div><div class="location-content"><div class="location-row"><span class="location-live"><i></i> ĐANG HOẠT ĐỘNG</span><span class="location-id">GYM 001</span></div><h3>The Grove Fitness</h3><p>Thảo Điền, TP. Hồ Chí Minh</p><div class="location-stats"><div><strong id="today-checkins">0</strong><span>Lượt hôm nay</span></div><div><strong>~15s</strong><span>Thời gian xác nhận</span></div></div></div></article><article class="privacy-tip"><span class="privacy-tip-icon">✳</span><div><strong>Riêng tư từ đầu</strong><span>Chỉ ghi lại lượt xác nhận. Không lưu thông tin sức khỏe hay lịch tập chi tiết.</span></div></article></aside></div>
+          <div class="gym-recent panel-card"><div class="panel-heading"><div><div class="eyebrow">CA LÀM VIỆC HÔM NAY</div><h2>Lượt vừa xác nhận</h2></div><span class="live-count"><i></i> CẬP NHẬT TRỰC TIẾP</span></div><div class="gym-table-wrap"><table><thead><tr><th>HỘI VIÊN</th><th>THỜI GIAN</th><th>CAM KẾT</th><th>TRẠNG THÁI</th></tr></thead><tbody id="gym-recent-rows"></tbody></table><div id="gym-empty" class="empty-state" hidden>Chưa có lượt xác nhận nào. Lượt mới sẽ xuất hiện ở đây.</div></div></div>
+        </section>
+      </main>
+
+      <nav class="mobile-nav" aria-label="Điều hướng mobile">
+        <button class="mobile-nav-item is-active" data-view="home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span>Tổng quan</span></button>
+        <button class="mobile-nav-item" data-view="commitment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-4.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.6-8 11-8 11Z"/><path d="m9 12 2 2 4-4"/></svg><span>Cam kết</span></button>
+        <button class="mobile-nav-item" data-view="gym"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 9h.01M15 9h.01"/></svg><span>Gym demo</span></button>
+      </nav>
+    </div>
+
+    <dialog class="modal" id="commitment-modal" aria-labelledby="modal-title">
+      <form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Đóng">×</button></form>
+      <div class="modal-emblem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></div>
+      <div class="eyebrow">MỘT BƯỚC NHỎ MỖI LẦN</div><h2 id="modal-title">Tạo cam kết mới</h2><p class="modal-description">Chọn mục tiêu phù hợp với lịch tập của bạn. Có thể thay đổi nhịp độ bất cứ lúc nào.</p>
+      <form id="new-commitment-form">
+        <label class="form-label" for="target-count">MỤC TIÊU CỦA BẠN</label><div class="target-selector" id="target-selector" role="group" aria-label="Số buổi tập mục tiêu"><button type="button" data-target="1"><strong>1</strong><span>buổi</span></button><button type="button" data-target="2"><strong>2</strong><span>buổi</span></button><button type="button" data-target="3"><strong>3</strong><span>buổi</span></button><button type="button" data-target="4"><strong>4</strong><span>buổi</span></button><button type="button" data-target="5" class="is-picked"><strong>5</strong><span>buổi</span></button></div><input type="hidden" name="target" id="target-count" value="5" />
+        <div class="commitment-duration"><span class="duration-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><span><strong>Thời gian cam kết</strong><small>7 ngày kể từ hôm nay</small></span><span class="duration-value">7 NGÀY</span></div>
+        <div class="modal-safe-note"><span>✳</span> Chỉ là cam kết cá nhân. Không đặt cọc, không phạt, không tiền thật.</div>
+        <button type="submit" class="button button-dark modal-submit"><span>Tạo cam kết</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+      </form>
+    </dialog>
+
+    <dialog class="modal checkin-modal" id="checkin-modal" aria-labelledby="checkin-modal-title">
+      <form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Đóng">×</button></form>
+      <div class="eyebrow">THE GROVE FITNESS · CHECK-IN</div><h2 id="checkin-modal-title">Bạn đang ở gym?</h2><p class="modal-description">Mở mã này cho lễ tân. Mã chỉ dùng một lần và hết hạn sau 2 phút.</p>
+      <div class="qr-frame" id="qr-frame" aria-label="Mã QR check-in demo"><div class="qr-grid" id="qr-grid"></div></div>
+      <div class="checkin-code-label">MÃ CỦA BẠN</div><div class="checkin-code" id="checkin-code-display">— — — — — —</div><div class="code-expiry"><span class="pulse-dot"></span><span>Mã hết hạn sau</span><strong id="code-countdown">02:00</strong></div>
+      <div class="demo-code-hint">Đang chạy bản demo · Truyền mã này vào quầy lễ tân để xác nhận thử.</div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">✓</span><span id="toast-message">Đã cập nhật</span></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
